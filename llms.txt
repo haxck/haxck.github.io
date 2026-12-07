@@ -10,7 +10,7 @@
 - [收集](https://www.haxck.com/blog/quote): 语录与收集
 - [清单](https://www.haxck.com/blog/list): 工具与资源清单
 - [我如何用 AI](https://www.haxck.com/blog/how-i-use-ai): AI 使用方式与实践
-- [RSS 订阅](https://www.haxck.com/blog/feed.xml): 全文 RSS Feed
+- [RSS 订阅](https://www.haxck.com/feed.xml): 全文 RSS Feed
 - [Echo](http://echo.haxck.com/): 在线写信服务
 - [NightMate](https://www.haxck.com/blog/lite-program/): 助眠微信小程序
 
